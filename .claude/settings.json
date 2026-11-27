@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python contar.py*)",
+      "Bash(python evals.py*)",
+      "Bash(python orquestador.py*)",
+      "Bash(python correr.py*)",
+      "Bash(pytest)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python .claude/hooks/guardia_bash.py"
+          }
+        ]
+      }
+    ]
+  }
+}
+

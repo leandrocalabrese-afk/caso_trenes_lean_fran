@@ -1,0 +1,224 @@
+[
+  {
+    "item_id": "AF-01",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Orden de Compra N° 430011742 Fecha de emisión 26 de septiembre de 2025 Proveedor GRÁFICA DEL PLATA S.A. — C.U.I.T. 30-71204885-7"
+      },
+      {
+        "documento_id": "DOC-1",
+        "pagina": 2,
+        "fragmento": "Detalle de renglones Renglón Descripción Unidad Cantidad 1 Libro de Registro, uso tareas base de seña"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La orden de compra N° 430011742 obra en DOC-1 con fecha de emisión 26 de septiembre de 2025, emitida por SOCIEDAD OPERADORA DE TRENES REGIONALES S.E. a favor de GRÁFICA DEL PLATA S.A. (la actora), con estado \"Emitida y notificada al proveedor\" y detalle de renglones de provisión de impresos. La afirmación se corrobora íntegramente. La contestación (CON, pág. 2) niega la entrega total de los materiales, pero no niega la existencia ni la fecha de la orden de compra, por lo que no altera el resultado respecto de este ítem."
+  },
+  {
+    "item_id": "AF-02",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 3,
+        "fragmento": "El pago se efectuará a los treinta (30) días corridos de la fecha de presentación de la factura en la casilla de recepción de proveedores"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La afirmación tiene dos componentes. (1) Moneda: respaldada por DOC-1 pág. 1 (\"Moneda de la operación dólares estadounidenses\") y DOC-1 pág. 3, cláusula 2 (facturar en la misma moneda), y por las facturas de DOC-2 expresadas en USD. (2) Plazo de pago: contradicho. La orden de compra N° 430011742 (DOC-1, pág. 3, cláusula 1) fija el pago a los treinta (30) días corridos de la presentación de la factura, condicionado a que se acompañe el remito conformado, y no a sesenta (60) días como se afirma. No consta en el corpus ningún pacto de 60 días. Como el plazo afirmado es un dato fáctico positivo contrario al documento, el ítem se marca contradicho. La búsqueda literal de \"sesenta (60) días\" no arrojó resultados. Las facturas de DOC-2 (pág. 1 a 5) confirman la orden de compra 430011742 como antecedente."
+  },
+  {
+    "item_id": "AF-03",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 1,
+        "fragmento": "Remito N° 0002-00011456"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La afirmación sostiene que la actora entregó la totalidad de los materiales de la orden de compra 430011742 según los remitos originales. DOC-3 pág. 1 contiene el Remito N° 0002-00011456 (5 de enero de 2026, Orden de compra 430011742, destinatario la demandada), que acredita la entrega de materiales. La afirmación no alega que los remitos fueron suscriptos de conformidad ni sin objeciones, por lo que las observaciones de DOC-3 págs. 5 y 6 no se usaron para contradecirla. Nota de alcance: el remito de pág. 1 documenta solo el renglón 3 (formulario, 12.000 unidades) y no se verificó el listado completo de renglones de la orden de compra (DOC-1); la suficiencia de la totalidad queda sujeta a revisión humana si se discute la cantidad."
+  },
+  {
+    "item_id": "AF-04",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 6,
+        "fragmento": "Recibido con observaciones. No se verificaron las cantidades"
+      },
+      {
+        "documento_id": "DOC-3",
+        "pagina": 5,
+        "fragmento": "Recibido sin conformar. Pendiente de verificación de cantidades"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La afirmación sostiene que la totalidad de los remitos fue suscripta de conformidad, sin objeción alguna. DOC-3 contiene seis remitos: los de páginas 1 a 4 constan como \"Recibido de conformidad\" (firmados por R. Quintana, Depósito Liniers), pero el remito N° 0002-00011760 (pág. 5) figura \"Recibido sin conformar. Pendiente de verificación de cantidades\" sin firma del responsable, y el remito N° 0002-00011807 (pág. 6) figura \"Recibido con observaciones. No se verificaron las cantidades\" también sin firma del responsable. Ambos constituyen objeciones documentadas, por lo que la afirmación de conformidad total sin objeciones está contradicha por la propia prueba de la actora. Se aplica el criterio de contradicción expreso para la afirmación de conformidad sin objeciones (distinto de la afirmación general de entrega según remitos, que no es el caso aquí)."
+  },
+  {
+    "item_id": "AF-05",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 5,
+        "fragmento": "Renglón Descripción Cantidad 4 Talonario, uso boleterías, planilla de recaudación 6.500"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La actora afirma que entregó 8.000 talonarios de planilla de recaudación para el renglón 4 de la orden de compra 430011742. El remito N° 0002-00011760 (23/02/2026), obrante en DOC-3 pág. 5, registra para el renglón 4 una cantidad de 6.500 talonarios, menor a la afirmada. Además, ese remito consigna \"Recibido sin conformar. Pendiente de verificación de cantidades\" y no tiene firma del responsable. No surge del corpus ningún otro remito que acredite 8.000 unidades para el renglón 4 (la búsqueda de \"8.000\" sólo arroja la demanda y la contestación, y DOC-3 pág. 1 y 6 corresponden a los renglones 3 y 2). La contestación niega expresamente la entrega, pero la contradicción surge del propio documento de prueba, por lo que la confianza es alta."
+  },
+  {
+    "item_id": "AF-06",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-2",
+        "pagina": 4,
+        "fragmento": "Total de la factura USD 3.208,79"
+      },
+      {
+        "documento_id": "DOC-2",
+        "pagina": 4,
+        "fragmento": "Son DÓLARES ESTADOUNIDENSES TRES MIL DOSCIENTOS OCHO CON 79/100."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La demanda afirma que la Factura de Crédito Electrónica MiPyMEs N° 0004-00000335 (20/02/2026) fue emitida por u$s 3.802,79. La factura original acompañada como DOC-2 pág. 4 consigna como concepto \"Provisión de impresos y formularios según orden de compra N° 430011742\" por USD 3.208,79, con el total de la factura en USD 3.208,79 y su importe en letras (TRES MIL DOSCIENTOS OCHO CON 79/100). La certificación contable DOC-4 pág. 2 también registra el comprobante 0004-00000335 por 3.208,79. El importe afirmado no coincide con el de la factura. Nota: la contestación (CON) no fue consultada en esta verificación; el veredicto se basa en la prueba documental."
+  },
+  {
+    "item_id": "AF-07",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "El expediente no contiene constancia de recepción de las facturas reclamadas (DOC-2: N° 0004-00000318, 0004-00000323, 0004-00000326, 0004-00000335 y 0004-00000336). Las facturas no tienen sello de mesa de entradas, acuse de recibo ni constancia de recepción; la búsqueda de \"acuse de recibo\" no arrojó resultados. Los remitos (DOC-3) acreditan entrega de mercadería, no recepción de facturas. La carta documento CD 214880917 y la nota PD-2026-00418 (DOC-5) son comunicaciones de la actora que aluden a la \"facturación oportunamente presentada\", pero no son acuses de la demandada sobre las facturas; además, el seguimiento de DOC-5 (pág. 3) refiere solo a CD y PD, no a las facturas, y el sello de la nota PD indica \"12 de marzo de 2016\", discordante con 2026. La contestación (CON, pág. 2, punto 4) niega expresamente la recepción de las facturas; si bien ello no decide el estado, no existe prueba documental que lo respalde. Se concluye sin_respaldo, con confianza alta por ausencia de constancias."
+  },
+  {
+    "item_id": "AF-08",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "baja",
+    "nota": "La afirmación refiere a un intercambio de correo electrónico previo a la demanda en el que la actora reclamó el pago. El intercambio no fue acompañado al legajo: el único cuerpo probatorio de la actora que menciona comunicaciones es DOC-5 (\"Intercambio postal y notas\"), que contiene una carta documento CD 214880917 (imposición 9/3/2026, entregada 11/3/2026) y una nota de pronto despacho PD-2026-00418, pero ningún correo electrónico. La búsqueda de \"correo\" en el corpus sólo arroja la mención en la demanda (DEM pág. 2, punto 8) y una cláusula de la orden de compra (DOC-1 pág. 3) que establece que las facturas se presentan por correo electrónico, lo que no acredita reclamo alguno. Conforme al criterio de comunicaciones no adjuntadas, corresponde sin_respaldo. Se marca confianza baja para revisión humana porque la contestación (CON pág. 2, punto 9) niega la intimación fehaciente previa, y la carta documento de DOC-5 podría ser confundida con el intercambio alegado; no obstante, ninguna pieza acredita un correo electrónico."
+  },
+  {
+    "item_id": "AF-09",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-5",
+        "pagina": 1,
+        "fragmento": "Carta documento CD 214880917 Pieza CD 214880917 Fecha de imposición 9 de marzo de 2026 Remitente GRÁFICA DEL PLATA S.A."
+      },
+      {
+        "documento_id": "DOC-5",
+        "pagina": 1,
+        "fragmento": "Intímoles el pago de la suma adeudada en concepto de facturas impagas correspondientes a la orden de compra N° 430011742, en el plazo de cuarenta y ocho (48) horas de recibida la presente, bajo apercibimiento de iniciar sin más trámite las acciones judiciales que por derecho correspondan"
+      },
+      {
+        "documento_id": "DOC-5",
+        "pagina": 1,
+        "fragmento": "Estado de la pieza Entregada el 11 de marzo de 2026"
+      },
+      {
+        "documento_id": "DOC-5",
+        "pagina": 3,
+        "fragmento": "CD 214880917 11 de marzo de 2026 Sin respuesta registrada a la fecha"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La carta documento CD 214880917 fue impuesta el 9 de marzo de 2026 y su texto intima al pago en 48 horas bajo apercibimiento de acciones judiciales (DOC-5 pág. 1). El estado de la pieza es \"Entregada el 11 de marzo de 2026\" (DOC-5 pág. 1). La constancia de seguimiento de la demandada registra la presentación CD 214880917 con \"Sin respuesta registrada a la fecha\" (DOC-5 pág. 3). Todos los elementos de la afirmación (fecha, número, intimación de 48 horas, entrega y falta de respuesta) tienen soporte documental. La contestación (CON, pto. IV.9) niega la intimación fehaciente, pero la negativa no altera la prueba concluyente de DOC-5. Nota: la nota PD-2026-00418 de DOC-5 pág. 2 tiene sello \"12 de marzo de 2016\", error de año que no afecta a AF-09 y debe tenerse en cuenta para otros ítems."
+  },
+  {
+    "item_id": "AF-10",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-5",
+        "pagina": 2,
+        "fragmento": "Sello de recepción 12 de marzo de 2016"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La demanda afirma que la nota de pronto despacho PD-2026-00418 fue presentada el 12 de marzo de 2026 con sello de recepción de Mesa General de Entradas de SOTR S.E. El documento de prueba DOC-5 (pág. 2) reproduce la nota PD-2026-00418, presentada ante Mesa General de Entradas, SOTR S.E., pero su sello de recepción indica \"12 de marzo de 2016\", no 2026. El número de nota, la dependencia receptora y el día y mes coinciden; sólo difiere el año, dato fáctico positivo opuesto al afirmado. Corresponde contradicción por año de sello de recepción distinto al afirmado. La confianza es alta porque el texto es legible y no hay ambigüedad en la página; no se consideró la contestación (CON) para decidir el estado."
+  },
+  {
+    "item_id": "AF-11",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-5",
+        "pagina": 3,
+        "fragmento": "CD 214880917 11 de marzo de 2026 Sin respuesta registrada a la fecha"
+      },
+      {
+        "documento_id": "DOC-5",
+        "pagina": 3,
+        "fragmento": "PD-2026-00418 12 de marzo de 2016 Sin respuesta registrada a la fecha"
+      }
+    ],
+    "confianza": "baja",
+    "nota": "La constancia de seguimiento de actuaciones de la demandada (DOC-5 pág. 3) acredita que la carta documento CD 214880917 (entregada el 11/03/2026, con intimación a pago en 48 horas) y la nota PD-2026-00418 figuran con \"Sin respuesta registrada a la fecha\", lo que respalda la falta de respuesta a ambas presentaciones. Limitaciones que justifican confianza baja y revisión humana: (i) ningún documento del corpus identifica el plazo normativo de respuesta que se afirma como vencido; (ii) el intercambio de correo electrónico invocado en DEM ¶8 no fue acompañado al legajo, por lo que no puede verificarse; (iii) el sello de recepción de la nota PD-2026-00418 dice \"12 de marzo de 2016\" (no 2026), discrepancia con DEM ¶10 que afecta el cómputo temporal; (iv) la demandada niega haber sido intimada de modo fehaciente (CON, punto 9). La conclusión jurídica de que el silencio \"configura\" la acción queda sujeta a la apreciación del juzgador."
+  },
+  {
+    "item_id": "AF-12",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-4",
+        "pagina": 2,
+        "fragmento": "el total de los créditos así registrados asciende a USD 73.798,76"
+      },
+      {
+        "documento_id": "DOC-4",
+        "pagina": 2,
+        "fragmento": "TOTAL  73.798,76"
+      },
+      {
+        "documento_id": "DOC-2",
+        "pagina": 4,
+        "fragmento": "Total de la factura USD 3.208,79"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La afirmación AF-12 sostiene que el total reclamado asciende a u$s 74.392,76 \"conforme el detalle que antecede y la certificación contable que se acompaña\". La certificación contable acompañada (DOC-4, pág. 2) fija el total de los créditos registrados en USD 73.798,76, por lo que el monto no coincide con la propia certificación invocada por la actora. La diferencia de u$s 594,00 se explica por la factura N° 0004-00000335: la demanda (DEM, pág. 2 y 4) la indica por u$s 3.802,79, mientras que la factura original (DOC-2, pág. 4) y la certificación (DOC-4, pág. 2) la consignan por u$s 3.208,79. La suma de las cinco facturas de DOC-2 (2.347,40 + 15.728,79 + 29.978,74 + 3.208,79 + 22.535,04) da 73.798,76. El total de u$s 74.392,76 sólo se obtiene usando el importe de 3.802,79, que no figura en la prueba documental. Se contradice el monto total afirmado. La contestación (CON, pág. 2) niega la suma, pero la conclusión surge de la prueba documental, por lo que la confianza es alta."
+  },
+  {
+    "item_id": "AF-13",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "La demanda (DEM, pág. 3, punto 13) afirma que la demandada quedó constituida en mora de pleno derecho el 22 de abril de 2026. Ningún documento de prueba fija esa fecha. La orden de compra (DOC-1, pág. 3, cláusula 1) establece que el pago se efectúa a los 30 días corridos de la presentación de la factura con remito conformado, pero no se acompaña la fecha de presentación de las facturas que permita calcular el vencimiento, y la búsqueda del texto \"22 de abril de 2026\" no arroja coincidencias en documentos de prueba. La única intimación de pago acompañada es la carta documento CD 214880917 (DOC-5, pág. 1), impuesta el 9 de marzo de 2026 y entregada el 11 de marzo de 2026, que otorga 48 horas de plazo; esta pieza no es compatible con una mora de pleno derecho fijada el 22 de abril y no sustituye la constancia faltante. La transferencia de 28 de abril de 2026 (DOC-6, pág. 1) es posterior a la fecha afirmada y no la acredita. Como la prueba no respalda la fecha puntual de constitución en mora, corresponde sin_respaldo."
+  },
+  {
+    "item_id": "AF-14",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 3,
+        "fragmento": "5. La presente orden de compra no genera intereses ni actualización de ninguna naturaleza a favor del proveedor."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La demanda (DEM, pág. 3, punto 14) reclama intereses desde la mora hasta el pago, a la tasa activa del Banco de la Nación Argentina para descuento a treinta días. La orden de compra N° 430011742 (DOC-1, pág. 3, cláusula 5) establece expresamente que no genera intereses ni actualización de ninguna naturaleza a favor del proveedor, lo que contradice el derecho a intereses invocado. Además, ningún documento del legajo fija la tasa BNA reclamada ni una fecha de constitución en mora distinta de la afirmada en la demanda. La contestación (CON, pág. 2, punto 10) niega la procedencia de intereses; esa negativa no decide el estado, pero es coherente con la cláusula documental. Las costas son una consecuencia procesal que no es objeto de verificación probatoria."
+  },
+  {
+    "item_id": "AF-15",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-6",
+        "pagina": 1,
+        "fragmento": "Fecha de la operación 28 de abril de 2026 Ordenante SOCIEDAD OPERADORA DE TRENES REGIONALES S.E. — C.U.I.T. 30-71540982-4 Beneficiario GRÁFICA DEL PLATA S.A. — C.U.I.T. 30-71204885-7 C.B.U. de destino 0110599530000012345678 Importe $ 48.920.330,15 Concepto Cancelación facturas 318, 323 y 326 — OC 430011742 Estado Acreditada"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La afirmación de inexistencia total de pagos es contradicha por la constancia de transferencia interbancaria (DOC-6, pág. 1) por $ 48.920.330,15, con estado \"Acreditada\", ordenada por la demandada a la cuenta de la actora e imputada a la cancelación de las facturas 318, 323 y 326 de la OC 430011742. La contestación (CON, pág. 2) reconoce expresamente esa transferencia, por lo que el hecho no está controvertido. Corresponde verificar si el pago fue imputado en la demanda, pero la afirmación de \"no efectuó pago alguno, ni total ni parcial\" resulta falsa según la prueba."
+  }
+]

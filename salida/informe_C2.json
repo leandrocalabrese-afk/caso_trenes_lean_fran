@@ -1,0 +1,183 @@
+{
+  "expediente_id": "C2",
+  "total_afirmaciones_evaluadas": 15,
+  "filas": [
+    {
+      "item_id": "AF-01",
+      "afirmacion": "Existencia de la orden de compra. En fecha 11 de marzo de 2025 la demandada emitió la orden de compra N° 4520002029, tramitada bajo el expediente EX-2025-00133907-APN-GCO#SOTR, por la cual encomendó a mi mandante la provisión del equipamiento que en ella se detalla.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-1",
+      "pagina": 1,
+      "fragmento": "Orden de Compra N° 4520002029 Fecha de emisión 11 de marzo de 2025 Proveedor EQUIPAMIENTO URBANO DEL SUR S.R.L.",
+      "confianza": "alta",
+      "nota": "La orden de compra N° 4520002029 de DOC-1 pág. 1 acredita la fecha de emisión, el expediente y la provisión a la actora. La contestación reconoce expresamente la emisión de la orden de compra (CON, sección V, punto 1)."
+    },
+    {
+      "item_id": "AF-02",
+      "afirmacion": "Plazo de pago pactado. Se acordó el pago a los sesenta (60) días de la fecha de presentación de la factura, plazo que se encuentra ampliamente vencido, encontrándose la demandada en mora.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-1",
+      "pagina": 3,
+      "fragmento": "El pago se efectuará a los cuarenta y cinco (45) días corridos de la fecha de presentación de la factura",
+      "confianza": "alta",
+      "nota": "La afirmación de un plazo de 60 días es contradicha por la cláusula 1 de la orden de compra en DOC-1 pág. 3, que fija 45 días corridos. La contestación niega el plazo de sesenta días, pero la cita documental es concluyente."
+    },
+    {
+      "item_id": "AF-03",
+      "afirmacion": "Entrega en tiempo y forma. Los ocho cambiadores de bebé fueron entregados en tiempo y forma el 14 de abril de 2025, conforme el remito N° 0002-00008644 que se acompaña.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-4",
+      "pagina": 1,
+      "fragmento": "la recepción de los ocho cambiadores de bebé no fue conformada",
+      "confianza": "alta",
+      "nota": "La fecha de entrega del 14/04/2025 tiene apoyo en DOC-3 pág. 1, pero el memorándum de la demandada (DOC-4 pág. 1) indica que la recepción no fue conformada por incumplimiento de especificaciones, lo que contradice la entrega en forma. El remito N° 0002-00008644 no obra en el legajo."
+    },
+    {
+      "item_id": "AF-04",
+      "afirmacion": "Conformidad del área requirente. El área requirente de la demandada prestó conformidad a la recepción del renglón 1, quedando expedito el trámite de pago de la factura correspondiente.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-4",
+      "pagina": 1,
+      "fragmento": "la recepción de los ocho cambiadores de bebé no fue conformada",
+      "confianza": "alta",
+      "nota": "El memorándum ME-2026-01254057-APN-GCA#SOTR de la demandada (DOC-4 pág. 1) deja constancia de que el área requirente no conformó la recepción del renglón 1. La afirmación de conformidad queda contradicha por ese documento, que la contestación (CON, pág. 2) también niega."
+    },
+    {
+      "item_id": "AF-05",
+      "afirmacion": "Rechazo de la primera factura en el portal de A.F.I.P. La factura N° 00005-00000143, emitida el 14 de abril de 2025, fue rechazada en el portal de A.F.I.P. por no contar con la certificación del usuario al momento del vencimiento, motivo por el cual la demandada solicitó su refacturación.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-3",
+      "pagina": 2,
+      "fragmento": "la factura se encuentra rechazada en el portal de AFIP, por no contar con la certificación del usuario al momento del vencimiento. Solicitamos proceder a la refacturación",
+      "confianza": "alta",
+      "nota": "El correo de la demandada del 28 de junio de 2025 en DOC-3 pág. 2 acredita el rechazo en AFIP por falta de certificación del usuario al vencimiento y la solicitud de refacturación. La contestación no niega específicamente este hecho."
+    },
+    {
+      "item_id": "AF-06",
+      "afirmacion": "Refacturación observada. En fecha 5 de julio de 2025 mi mandante emitió la factura N° 00005-00000158 por el mismo importe, que también fue observada por la demandada.",
+      "origen_demanda_pagina": 2,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "baja",
+      "nota": "DOC-2 pág. 2 acredita la emisión de la factura N° 00005-00000158 el 5/07/2025 por $399.784,00, igual a la factura 143. Ningún documento de prueba acredita que esa factura haya sido observada por la demandada; solo la CON lo menciona, lo que requiere revisión humana."
+    },
+    {
+      "item_id": "AF-07",
+      "afirmacion": "Rechazo por tipo de cambio. La factura N° 00005-00000172, emitida el 9 de agosto de 2025, fue rechazada por la demandada por aplicar un tipo de cambio distinto del que correspondía al día de emisión, indicándose que el total a facturar ascendía a $ 452.535,16.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-3",
+      "pagina": 3,
+      "fragmento": "aplicando un tipo de cambio que no corresponde al día de emisión",
+      "confianza": "alta",
+      "nota": "El correo del 9/8/2025 en DOC-3 pág. 3 documenta el rechazo de la factura 00005-00000172 por tipo de cambio incorrecto y el total a facturar de $ 452.535,16. La contestación reconoce la observación de esa factura y el importe indicado."
+    },
+    {
+      "item_id": "AF-08",
+      "afirmacion": "Contabilización de la factura reclamada. La factura N° 00005-00000173, que es la que se reclama en autos, fue procesada por la demandada y contabilizada el 10 de agosto de 2025, según le fuera informado a mi mandante por la propia Tesorería.",
+      "origen_demanda_pagina": 2,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "baja",
+      "nota": "No existe constancia de la contabilización de la factura 00005-00000173: la comunicación de Tesorería de DOC-3 pág. 4 refiere a la factura 00005-00000172 contabilizada el 10/08/2025, y CON niega expresamente la contabilización de la 173. Requiere revisión humana por la discrepancia en la numeración."
+    },
+    {
+      "item_id": "AF-09",
+      "afirmacion": "Intercambio de correo electrónico. Con anterioridad a promover la presente acción mi mandante mantuvo con la demandada un intercambio de correo electrónico en el que reclamó el pago de lo adeudado, sin obtener respuesta que lo satisficiera.",
+      "origen_demanda_pagina": 3,
+      "estado": "respaldada",
+      "documento_id": "DOC-3",
+      "pagina": 4,
+      "fragmento": "Respecto de fechas de transferencia no poseo información",
+      "confianza": "baja",
+      "nota": "DOC-3 acredita un intercambio de correos entre las partes, admitido en parte por la demandada en CON (pto. VI), con consultas de la actora sobre el estado y pago de la factura respondidas sin información concluyente. La afirmación de un reclamo expreso de pago no surge literalmente de los correos, que la contestación desconoce, por lo que requiere revisión humana."
+    },
+    {
+      "item_id": "AF-10",
+      "afirmacion": "Carta documento. En fecha 12 de enero de 2026 mi parte remitió a la demandada la carta documento N° CD 197340228, intimándola al pago en el plazo de cuarenta y ocho (48) horas bajo apercibimiento de iniciar las acciones judiciales pertinentes. La pieza postal fue efectivamente entregada y no mereció respuesta alguna.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "baja",
+      "nota": "El legajo no contiene la carta documento CD 197340228 ni constancia de su entrega, y la CON niega su remisión. DOC-4 (pág. 2) responde una nota de pronto despacho del 15/01/2026, lo que exige revisión humana sobre si hubo respuesta."
+    },
+    {
+      "item_id": "AF-11",
+      "afirmacion": "Pronto despacho. En fecha 15 de enero de 2026 se presentó ante la Mesa de Entradas de la demandada la nota de pronto despacho N° PD-2026-00061, cuya recepción consta con el sello de Mesa General de Entradas, SOTR S.E.",
+      "origen_demanda_pagina": 3,
+      "estado": "respaldada",
+      "documento_id": "DOC-4",
+      "pagina": 2,
+      "fragmento": "Se acusa recibo de la nota de pronto despacho presentada en fecha 15 de enero de 2026 ante la Mesa General de Entradas de esta sociedad",
+      "confianza": "alta",
+      "nota": "La Secretaría General acusa recibo de la nota PD-2026-00061 presentada el 15/01/2026 ante la Mesa General de Entradas (DOC-4, pág. 2). La contestación no controvierte esta presentación."
+    },
+    {
+      "item_id": "AF-12",
+      "afirmacion": "Suma total reclamada. El total reclamado en autos asciende a PESOS CUATROCIENTOS NOVENTA Y OCHO MIL DOSCIENTOS DOCE CON 70/100 ($ 498.212,70), conforme el detalle que antecede y la certificación contable que se acompaña.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "La certificación contable invocada no integra el legajo de prueba y ningún DOC-X acredita el total de $498.212,70. Las únicas constancias de facturación (DOC-2 pág. 4 y DOC-3 pág. 3) fijan un importe de $452.535,16."
+    },
+    {
+      "item_id": "AF-13",
+      "afirmacion": "Fecha de constitución en mora. La demandada quedó constituida en mora de pleno derecho el 10 de octubre de 2025, por haber vencido el plazo pactado sin que mediara pago ni observación alguna.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "Ningún documento de prueba fija la fecha de constitución en mora del 10 de octubre de 2025. La orden de compra en DOC-1 pág. 3 (cláusula 5) excluye intereses por demora en la conformación."
+    },
+    {
+      "item_id": "AF-14",
+      "afirmacion": "Intereses pretendidos. Se reclaman los intereses devengados desde la fecha de mora y hasta el efectivo pago, a la tasa activa que aplica el Banco de la Nación Argentina para sus operaciones de descuento de documentos a treinta días, con más las costas del proceso.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "La orden de compra (DOC-1, pág. 3, cláusula 5) no fija tasa de interés alguna y excluye intereses por demora, por lo que no hay sustento para la tasa activa BNA reclamada. El legajo tampoco contiene constancia de la fecha de mora ni de una tasa aplicable."
+    },
+    {
+      "item_id": "AF-15",
+      "afirmacion": "Inexistencia de pagos parciales. La demandada no efectuó pago alguno, ni total ni parcial, imputable a la obligación que se reclama en autos.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "baja",
+      "nota": "Ningún documento DOC-X contiene constancia de pago o transferencia imputada a la obligación, y DOC-3 pág. 4 (Tesorería) solo indica que la factura fue contabilizada, sin informar pagos. La inexistencia de pagos no está acreditada expresamente, por lo que requiere revisión humana."
+    }
+  ],
+  "resumen_estados": {
+    "respaldada": 5,
+    "sin_respaldo": 7,
+    "contradicha": 3
+  },
+  "requieren_revision_humana": [
+    "AF-06",
+    "AF-08",
+    "AF-09",
+    "AF-10",
+    "AF-15"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "expediente_id": "C5",
+  "total_afirmaciones_evaluadas": 15,
+  "filas": [
+    {
+      "item_id": "AF-01",
+      "afirmacion": "Fecha de ingreso y antigüedad reconocida. Mi mandante ingresó a trabajar bajo dependencia de la demandada el 2 de mayo de 2016, con antigüedad reconocida desde el 1 de agosto de 2013 por los servicios prestados en la empresa antecesora.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-1",
+      "pagina": 1,
+      "fragmento": "Fecha de ingreso 2 de mayo de 2016",
+      "confianza": "alta",
+      "nota": "La fecha de ingreso y la antigüedad desde el 1 de agosto de 2013 surgen de los recibos (DOC-1 pág. 1) y de la pericia contable (DOC-3 pág. 2). La demandada reconoce expresamente la antigüedad desde el 1 de agosto de 2013 en CON pág. 2."
+    },
+    {
+      "item_id": "AF-02",
+      "afirmacion": "Categoría profesional y tareas. Mi mandante se desempeñó como Auxiliar de estación, categoría 8 del C.C.T. 1764/18 «E», realizando tareas de atención al público, control de acceso y manejo de recaudación.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-1",
+      "pagina": 1,
+      "fragmento": "Categoría Auxiliar de estación, categoría 6",
+      "confianza": "alta",
+      "nota": "Los recibos de haberes (DOC-1 pág. 1) y la pericia contable (DOC-3 pág. 2) registran la categoría 6, no la categoría 8 afirmada. Las tareas de atención al público, control de acceso y manejo de recaudación no surgen de ningún documento de prueba."
+    },
+    {
+      "item_id": "AF-03",
+      "afirmacion": "Jornada y régimen horario. Mi mandante cumplió una jornada rotativa de seis horas diarias en turnos de mañana, tarde y noche, con dos francos semanales no coincidentes, régimen que generó el adicional por trabajo nocturno que nunca le fue abonado.",
+      "origen_demanda_pagina": 2,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "Ningún documento de prueba (DOC-1 a DOC-5) acredita jornada rotativa de seis horas, turnos, francos ni adicional nocturno impago, y la CON (pág. 2, punto 2) niega expresamente la jornada rotativa. Los recibos de haberes y la pericia contable no contienen conceptos de nocturnidad ni registros horarios."
+    },
+    {
+      "item_id": "AF-04",
+      "afirmacion": "Mejor remuneración mensual, normal y habitual. La mejor remuneración mensual, normal y habitual percibida por mi mandante en el último año asciende a $ 1.284.320,18, correspondiente al mes de junio de 2025, base sobre la cual se practica la liquidación que se acompaña.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-3",
+      "pagina": 3,
+      "fragmento": "Total remunerativo 820.723,20 912.480,44 311.548,16",
+      "confianza": "alta",
+      "nota": "Los totales de junio de 2025 en DOC-1 pág. 2 y DOC-3 pág. 3 suman 1.133.080,44 (912.480,44 remunerativos más 220.600,00 no remunerativos), no 1.284.320,18. La cifra reclamada no es reproducible con los conceptos certificados."
+    },
+    {
+      "item_id": "AF-05",
+      "afirmacion": "Composición de los rubros remunerativos. La remuneración de mi mandante se integró con sueldo básico, adicional por antigüedad del nueve por ciento, adicional de convenio y presentismo.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-1",
+      "pagina": 1,
+      "fragmento": "Sueldo básico 30 días 612.480,00",
+      "confianza": "alta",
+      "nota": "El recibo de mayo de 2025 (DOC-1 pág. 1) consigna como conceptos remunerativos el sueldo básico, la antigüedad del 9 %, el adicional convenio y el presentismo, lo que coincide con la pericia (DOC-3 pág. 3). La contestación impugna la base por incluir conceptos no remunerativos, pero no niega la composición de estos rubros remunerativos."
+    },
+    {
+      "item_id": "AF-06",
+      "afirmacion": "Rubros abonados como no remunerativos. La demandada abonó a mi mandante los conceptos «Adicional mensual SUBE» y «Falla de caja» consignándolos como no remunerativos en los recibos de haberes.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-1",
+      "pagina": 1,
+      "fragmento": "Adicional mensual SUBE   128.420,00",
+      "confianza": "alta",
+      "nota": "Los recibos de DOC-1 consignan «Adicional mensual SUBE» y «Falla de caja» en la columna no remunerativa, y la contestación (CON, págs. 2-3) admite ese carácter. No hay prueba que contradiga la afirmación."
+    },
+    {
+      "item_id": "AF-07",
+      "afirmacion": "Causa de la extinción. La demandada dispuso el despido sin invocación de causa, limitándose a comunicar la decisión de prescindir de los servicios de mi mandante.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-2",
+      "pagina": 3,
+      "fragmento": "queda despedida con justa causa por abandono de trabajo , artículo 244 de la Ley de Contrato de Trabajo",
+      "confianza": "alta",
+      "nota": "La carta documento CD 258114022 (DOC-2 pág. 3) invoca expresamente justa causa por abandono de trabajo (art. 244 LCT), lo que contradice el despido sin invocación de causa. La negativa de la contestación no altera el veredicto documental."
+    },
+    {
+      "item_id": "AF-08",
+      "afirmacion": "Intimación previa cursada por la trabajadora. Con anterioridad al distracto mi mandante intimó a la demandada mediante telegrama laboral a que registrara correctamente su categoría profesional y abonara las diferencias salariales devengadas.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-2",
+      "pagina": 1,
+      "fragmento": "Intímoles plazo cuarenta y ocho horas procedan a registrar correctamente mi categoría profesional",
+      "confianza": "baja",
+      "nota": "El Telegrama Ley 23.789 TL 88204617, impuesto el 23/06/2025 (DOC-2 pág. 1), intima a registrar la categoría y abonar diferencias antes del despido. La contestación desconoce expresamente esta documental (CON pág. 3), por lo que se requiere revisión humana."
+    },
+    {
+      "item_id": "AF-09",
+      "afirmacion": "Entrega de los certificados del artículo 80. La demandada nunca entregó ni puso a disposición de mi mandante los certificados de trabajo y de aportes previstos en el artículo 80 de la Ley de Contrato de Trabajo, pese a encontrarse vencido el plazo legal.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-5",
+      "pagina": 1,
+      "fragmento": "Se comunica que los certificados previstos en el artículo 80 de la Ley de Contrato de Trabajo se encuentran confeccionados y a su disposición en la Gerencia de Recursos Humanos",
+      "confianza": "alta",
+      "nota": "La nota del 18/07/2025 (DOC-5 pág. 1) y la Carta Documento CD 258114022 (DOC-2 pág. 3) acreditan que los certificados del art. 80 fueron puestos a disposición de la actora, lo que contradice la afirmación. La constancia de DOC-5 pág. 2 indica que la ex dependiente no los retiró."
+    },
+    {
+      "item_id": "AF-10",
+      "afirmacion": "Intercambio de correo electrónico con el área de personal. Con anterioridad al distracto mi mandante mantuvo con el área de personal de la demandada un intercambio de correo electrónico en el que reclamó la correcta registración de su categoría, sin obtener respuesta.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "El intercambio de correo electrónico con el área de personal no fue acompañado en el legajo; los DOC-1 a DOC-5 solo contienen recibos, telegramas, pericia, acta SECLO y notas de RRHH. TAREA COMPLETADA: veredicto emitido."
+    },
+    {
+      "item_id": "AF-11",
+      "afirmacion": "Intimación por vía telegráfica. En fecha 23 de junio de 2025 mi mandante remitió el telegrama laboral N° TL 88204617 intimando a la empleadora en los términos de la ley 24.013, bajo apercibimiento de considerarse en situación de despido indirecto.",
+      "origen_demanda_pagina": 3,
+      "estado": "respaldada",
+      "documento_id": "DOC-2",
+      "pagina": 1,
+      "fragmento": "Telegrama Ley 23.789 N° TL 88204617",
+      "confianza": "alta",
+      "nota": "El telegrama TL 88204617, impuesto el 23 de junio de 2025, obra en DOC-2 pág. 1 con la intimación bajo Ley 24.013 y el apercibimiento de despido indirecto. La contestación solo desconoce la documental en forma genérica, sin negar este telegrama en particular."
+    },
+    {
+      "item_id": "AF-12",
+      "afirmacion": "Suma total reclamada. El total reclamado en autos asciende a PESOS CUARENTA Y UN MILLONES DOSCIENTOS OCHENTA Y CUATRO MIL SEISCIENTOS TREINTA CON 55/100 ($ 41.284.630,55), conforme el detalle que antecede y la liquidación que antecede.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "baja",
+      "nota": "Ningún documento de prueba (DOC-1 a DOC-5) acredita el total de $ 41.284.630,55; la contestación lo niega (CON pág. 2, punto 8) y la liquidación que la afirmación invoca (DEM) no está en el legajo. Requiere revisión humana."
+    },
+    {
+      "item_id": "AF-13",
+      "afirmacion": "Fecha de constitución en mora. La demandada quedó constituida en mora de pleno derecho el 14 de julio de 2025, por haber vencido el plazo pactado sin que mediara pago ni observación alguna.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "Ningún documento de prueba fija una constitución en mora el 14 de julio de 2025; esa fecha corresponde a la Carta Documento CD 258114022 de despido (DOC-2 pág. 2-3), que no intima pago. El telegrama de DOC-2 pág. 1 intimaba a regularizar categoría y pagar diferencias en 48 horas, sin fijar mora en esa fecha."
+    },
+    {
+      "item_id": "AF-14",
+      "afirmacion": "Intereses pretendidos. Se reclaman los intereses devengados desde la fecha de mora y hasta el efectivo pago, a la tasa activa de la cartera general nominal anual vencida a treinta días del Banco de la Nación Argentina, capitalizable conforme el acta 2764 de la C.N.A.T., con más las costas del proceso.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "Ningún documento de prueba fija tasa activa del Banco Nación, fecha de mora ni capitalización de intereses. La CON niega la capitalización conforme acta 2764 sin que el legajo lo acredite."
+    },
+    {
+      "item_id": "AF-15",
+      "afirmacion": "Inexistencia de pagos parciales. La demandada no efectuó pago alguno, ni total ni parcial, imputable a la obligación que se reclama en autos.",
+      "origen_demanda_pagina": 3,
+      "estado": "contradicha",
+      "documento_id": "DOC-1",
+      "pagina": 3,
+      "fragmento": "Abonada por transferencia a la cuenta de la trabajadora.",
+      "confianza": "alta",
+      "nota": "Obra constancia de transferencia bancaria por $ 1.543.485,88 del 8/8/2025 a la cuenta de la actora por la liquidación final, lo que contradice la afirmación de ausencia total de pagos. La propia contestación (CON, pág. 2, punto V.2) reconoce ese pago."
+    }
+  ],
+  "resumen_estados": {
+    "respaldada": 5,
+    "sin_respaldo": 5,
+    "contradicha": 5
+  },
+  "requieren_revision_humana": [
+    "AF-08",
+    "AF-12"
+  ]
+}

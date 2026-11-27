@@ -1,0 +1,187 @@
+[
+  {
+    "item_id": "AF-01",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Orden de Compra N° CT-42/2024 Fecha de emisión 3 de junio de 2024"
+      },
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Expediente EX-2024-00297714-APN-GIN#SOTR"
+      },
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Lugar de entrega Ramal Retiro — Villa Rosa"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La orden de compra CT-42/2024 en DOC-1 pág. 1 acredita la fecha, el expediente y el ramal Retiro — Villa Rosa. La contestación reconoce expresamente la existencia del contrato CT-42/2024."
+  },
+  {
+    "item_id": "AF-02",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ningún documento de prueba acredita guardia permanente, atención de emergencias en dos horas, dotación ni equipamiento exclusivo; DOC-1 pág. 2 enumera solo cuatro renglones de tareas de vía. CON pág. 2 niega expresamente la guardia permanente."
+  },
+  {
+    "item_id": "AF-03",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 3,
+        "fragmento": "Los precios unitarios son firmes y definitivos por todo el plazo contractual. El contrato no admite redeterminación, actualización ni reconocimiento de mayores costos por ningún concepto."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La cláusula 2 de la orden de compra CT-42/2024 (DOC-1 pág. 3) fija precios firmes y excluye expresamente la redeterminación por índices, en contra de lo afirmado. La CON (punto 2 y VI) niega la redeterminación, coincidiendo con la prueba."
+  },
+  {
+    "item_id": "AF-04",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 3,
+        "fragmento": "El pago de cada certificación se efectuará a los sesenta (60) días corridos de su presentación"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La cláusula 1 del contrato en DOC-1 pág. 3 fija el pago a 60 días corridos de presentación de cada certificación. Las facturas de DOC-3 (emitidas entre el 5/9/2025 y el 4/12/2025) permiten computar el vencimiento, y la CON solo niega de forma genérica sin controvertir el plazo."
+  },
+  {
+    "item_id": "AF-05",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-2",
+        "pagina": 4,
+        "fragmento": "Sin conformar. La Inspección de Obra observa que el ítem 1 no fue ejecutado en el período y descuenta los metros correspondientes"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "El parte PS-2025-1113 (noviembre de 2025) consta sin conformar y con observación de la Inspección de Obra, por lo que no se conformaron todos los partes sin observaciones. La contestación en CON pág. 2 niega la conformación total, lo que coincide con la prueba documental."
+  },
+  {
+    "item_id": "AF-06",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-2",
+        "pagina": 1,
+        "fragmento": "Rebaje de riel por amolado, vía principal ascendente 1.050"
+      },
+      {
+        "documento_id": "DOC-2",
+        "pagina": 3,
+        "fragmento": "Rebaje de riel por amolado, vía principal ascendente 1.050"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "Los partes conformados de DOC-2 registran solo 1.050 metros en agosto y 1.050 en octubre de 2025 para el ítem 1 (2.100 en total), y 0 en noviembre. Los 4.200 metros corresponden a la cantidad contractual de DOC-1 pág. 2, no a lo ejecutado."
+  },
+  {
+    "item_id": "AF-07",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 4,
+        "fragmento": "Total de la factura $ 38.118.406,31"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La factura N° 0003-00001288 de noviembre de 2025 en DOC-3 pág. 4 consigna un total de $ 38.118.406,31, no $ 43.525.126,57. DOC-4 pág. 1 y DOC-5 pág. 2 confirman el mismo importe."
+  },
+  {
+    "item_id": "AF-08",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-4",
+        "pagina": 1,
+        "fragmento": "la certificación correspondiente al mes de noviembre de 2025 fue observada por la Inspección de Obra"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La certificación de noviembre de 2025 fue observada por la Inspección de Obra mediante la nota NO-2026-00318442 (DOC-4, pág. 1), lo que contradice que ninguna certificación haya sido observada. La contestación también reconoce la observación, aunque el cumplimiento de los plazos contractuales no fue verificado."
+  },
+  {
+    "item_id": "AF-09",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ninguno de los documentos de prueba DOC-1 a DOC-5 contiene correos electrónicos ni constancia de reclamo de pago previo a la demanda. El intercambio de correo electrónico invocado no fue acompañado en el legajo, por lo que corresponde sin_respaldo conforme al criterio legal."
+  },
+  {
+    "item_id": "AF-10",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ninguno de los documentos de prueba (DOC-1 a DOC-5) contiene la carta documento CD 231907744 ni acredita su envío, entrega o falta de respuesta. La contestación niega la falta de respuesta a las presentaciones de la actora, pero ello no suple la ausencia de constancia documental."
+  },
+  {
+    "item_id": "AF-11",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-4",
+        "pagina": 2,
+        "fragmento": "registrado por la Mesa General de Entradas el 22 de enero de 2026"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "DOC-4 pág. 2 confirma el número RA-2026-00092, la fecha del 22 de enero de 2026 y el registro por la Mesa General de Entradas. El documento denomina la presentación reclamo administrativo previo y no nota de pronto despacho, diferencia terminológica que no altera el hecho."
+  },
+  {
+    "item_id": "AF-12",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-5",
+        "pagina": 2,
+        "fragmento": "TOTAL  181.024.192,18"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La certificación contable acompañada (DOC-5 pág. 2) totaliza 181.024.192,18, no los 186.430.912,44 reclamados. El total declarado no coincide con la certificación que la demanda invoca como respaldo."
+  },
+  {
+    "item_id": "AF-13",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ningún documento de prueba fija una constitución en mora el 3 de febrero de 2026; DOC-1 solo prevé un plazo de 60 días corridos sin una fecha de vencimiento concreta. Además, DOC-4 pág. 1 registra la observación de la certificación de noviembre de 2025, lo que no se condice con la afirmación de ausencia de observación."
+  },
+  {
+    "item_id": "AF-14",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "La orden de compra CT-42/2024 (DOC-1, pág. 3, cláusula 5) no prevé intereses ni actualización por demoras y no fija tasa alguna, por lo que no existe sustento para el reclamo a tasa activa BNA capitalizable. La contestación (CON) niega la capitalización de intereses."
+  },
+  {
+    "item_id": "AF-15",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-5",
+        "pagina": 1,
+        "fragmento": "pendientes de cobro a la fecha de este informe"
+      },
+      {
+        "documento_id": "DOC-4",
+        "pagina": 2,
+        "fragmento": "se encuentran conformadas y en trámite de pago"
+      }
+    ],
+    "confianza": "baja",
+    "nota": "La certificación contable DOC-5 pág. 1 informa que los comprobantes de la actora están pendientes de cobro, y el dictamen DOC-4 pág. 2 indica que las certificaciones están en trámite de pago. La contestación CON niega adeudar suma alguna, por lo que se requiere revisión humana."
+  }
+]

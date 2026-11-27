@@ -1,0 +1,181 @@
+{
+  "expediente_id": "C1",
+  "total_afirmaciones_evaluadas": 15,
+  "filas": [
+    {
+      "item_id": "AF-01",
+      "afirmacion": "Existencia de la orden de compra. En fecha 26 de septiembre de 2025 la demandada emitió a favor de mi mandante la orden de compra N° 430011742, por la cual le encomendó la provisión de los impresos que en ella se detallan.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-1",
+      "pagina": 1,
+      "fragmento": "Orden de Compra N° 430011742 Fecha de emisión 26 de septiembre de 2025 Proveedor GRÁFICA DEL PLATA S.A.",
+      "confianza": "alta",
+      "nota": "La orden de compra en DOC-1 pág. 1 confirma su número y fecha de emisión (26/09/2025) a favor de la actora. El detalle de renglones en pág. 2 acredita la provisión de impresos encomendada, y la contestación reconoce la emisión de la orden."
+    },
+    {
+      "item_id": "AF-02",
+      "afirmacion": "Moneda y plazo de pago pactados. Las partes convinieron que la facturación se emitiría en dólares estadounidenses y que el pago se efectuaría a los sesenta (60) días de la fecha de presentación de cada factura, plazo que a la fecha se encuentra ampliamente vencido respecto de la totalidad de las facturas reclamadas.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-1",
+      "pagina": 3,
+      "fragmento": "El pago se efectuará a los treinta (30) días corridos de la fecha de presentación de la factura",
+      "confianza": "alta",
+      "nota": "La moneda en dólares está respaldada (DOC-1 pág. 1; DOC-2), pero la orden de compra fija un plazo de 30 días corridos y no de 60 días (DOC-1 pág. 3)."
+    },
+    {
+      "item_id": "AF-03",
+      "afirmacion": "Entrega de la totalidad de los materiales. Mi mandante entregó a la demandada la totalidad de los materiales comprendidos en la orden de compra, conforme surge de los remitos originales que se acompañan.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-3",
+      "pagina": 1,
+      "fragmento": "Remito N° 0002-00011456",
+      "confianza": "baja",
+      "nota": "Los remitos de entrega en DOC-3 respaldan la entrega de materiales comprendidos en la orden de compra 430011742. La contestación (CON) niega expresamente la entrega total, por lo que requiere revisión humana."
+    },
+    {
+      "item_id": "AF-04",
+      "afirmacion": "Conformidad de los remitos. La totalidad de los remitos fue suscripta de conformidad por el personal de la demandada, sin que se formulara objeción alguna respecto de la mercadería recibida.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-3",
+      "pagina": 6,
+      "fragmento": "Recibido con observaciones. No se verificaron las cantidades",
+      "confianza": "alta",
+      "nota": "Los remitos de DOC-3 págs. 5 y 6 constan como recibidos sin conformar o con observaciones, y sin firma del responsable, lo que contradice la conformidad sin objeciones afirmada. La contestación (CON) niega este hecho, pero la prueba documental es concluyente."
+    },
+    {
+      "item_id": "AF-05",
+      "afirmacion": "Cantidad entregada del renglón 4. En cumplimiento del renglón 4 de la orden de compra mi mandante entregó ocho mil (8.000) talonarios de planilla de recaudación para uso en boleterías.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-3",
+      "pagina": 5,
+      "fragmento": "Talonario, uso boleterías, planilla de recaudación 6.500",
+      "confianza": "alta",
+      "nota": "La demanda afirma 8.000 talonarios del renglón 4, pero el remito N° 0002-00011760 (DOC-3, pág. 5) registra 6.500 unidades, recibidas sin conformar. La orden de compra (DOC-1, pág. 2) también fija 6.500 para ese renglón."
+    },
+    {
+      "item_id": "AF-06",
+      "afirmacion": "Importe de la factura del inciso d). La factura de crédito electrónica MiPyMEs N° 0004-00000335, de fecha 20 de febrero de 2026, fue emitida por la suma de u$s 3.802,79.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-2",
+      "pagina": 4,
+      "fragmento": "Total de la factura USD 3.208,79",
+      "confianza": "alta",
+      "nota": "La factura N° 0004-00000335 de DOC-2 pág. 4 consigna un total de USD 3.208,79, no USD 3.802,79. La certificación contable de DOC-4 pág. 2 también registra ese comprobante por USD 3.208,79."
+    },
+    {
+      "item_id": "AF-07",
+      "afirmacion": "Recepción de las facturas por la demandada. La totalidad de las facturas reclamadas fue presentada y efectivamente recibida por la demandada, quedando acreditada su recepción con las constancias que se acompañan.",
+      "origen_demanda_pagina": 2,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "Las facturas reclamadas (DOC-2) se acompañan sin acuse de recibo, sello de mesa de entradas ni constancia de recepción por la demandada. Los remitos (DOC-3) acreditan entrega de mercadería y no recepción de facturas, y la nota PD-2026-00418 (DOC-5) no constituye constancia de recepción de las facturas."
+    },
+    {
+      "item_id": "AF-08",
+      "afirmacion": "Intercambio de correo electrónico. Con anterioridad a promover la presente acción mi mandante mantuvo con la demandada un intercambio de correo electrónico en el que reclamó el pago de lo adeudado, sin obtener respuesta que lo satisficiera.",
+      "origen_demanda_pagina": 2,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "El legajo no contiene correos electrónicos; DOC-5 solo acompaña una carta documento (CD 214880917) y una nota de pronto despacho (PD-2026-00418). El intercambio de correo electrónico invocado no fue acompañado."
+    },
+    {
+      "item_id": "AF-09",
+      "afirmacion": "Carta documento. En fecha 9 de marzo de 2026 mi parte remitió a la demandada la carta documento N° CD 214880917, intimándola al pago en el plazo de cuarenta y ocho (48) horas bajo apercibimiento de iniciar las acciones judiciales pertinentes. La pieza postal fue efectivamente entregada y no mereció respuesta alguna.",
+      "origen_demanda_pagina": 3,
+      "estado": "respaldada",
+      "documento_id": "DOC-5",
+      "pagina": 1,
+      "fragmento": "Pieza CD 214880917 Fecha de imposición 9 de marzo de 2026",
+      "confianza": "baja",
+      "nota": "La carta documento CD 214880917 fue impuesta el 9/3/2026, entregada el 11/3/2026 y figura sin respuesta registrada (DOC-5, págs. 1 y 3). La contestación niega la intimación fehaciente (CON, pág. 2, punto 9), por lo que requiere revisión humana."
+    },
+    {
+      "item_id": "AF-10",
+      "afirmacion": "Pronto despacho. En fecha 12 de marzo de 2026 se presentó ante la Mesa de Entradas de la demandada la nota de pronto despacho N° PD -2026-00418, cuya recepción consta con el sello de Mesa General de Entradas, SOTR S.E..",
+      "origen_demanda_pagina": 3,
+      "estado": "contradicha",
+      "documento_id": "DOC-5",
+      "pagina": 2,
+      "fragmento": "Sello de recepción 12 de marzo de 2016",
+      "confianza": "alta",
+      "nota": "El sello de recepción de la nota PD-2026-00418 en DOC-5 pág. 2 consigna el año 2016 y no 2026, contradiciendo la fecha afirmada. La pág. 3 de DOC-5 reproduce la misma fecha errónea, por lo que la discrepancia es concluyente."
+    },
+    {
+      "item_id": "AF-11",
+      "afirmacion": "Silencio de la demandada. Ninguna de las presentaciones referidas fue respondida por la demandada dentro de los plazos que la normativa aplicable le impone, configurándose el silencio que habilita la presente acción.",
+      "origen_demanda_pagina": 3,
+      "estado": "respaldada",
+      "documento_id": "DOC-5",
+      "pagina": 3,
+      "fragmento": "Sin respuesta registrada a la fecha",
+      "confianza": "baja",
+      "nota": "La constancia de seguimiento en DOC-5 pág. 3 registra sin respuesta para CD 214880917 y PD-2026-00418, pero ningún documento identifica la normativa de plazos aplicable ni su vencimiento. Además, CON (pág. 2, ítem 9) niega la intimación fehaciente y el sello de la PD-2026-00418 consigna el año 2016, lo que requiere revisión humana."
+    },
+    {
+      "item_id": "AF-12",
+      "afirmacion": "Suma total reclamada. El total reclamado en autos asciende a DÓLARES ESTADOUNIDENSES SETENTA Y CUATRO MIL TRESCIENTOS NOVENTA Y DOS CON 76/100 (u$s 74.392,76), conforme el detalle que antecede y la certificación contable que se acompaña.",
+      "origen_demanda_pagina": 3,
+      "estado": "contradicha",
+      "documento_id": "DOC-4",
+      "pagina": 2,
+      "fragmento": "TOTAL  73.798,76",
+      "confianza": "alta",
+      "nota": "La afirmación dice que la certificación contable respalda USD 74.392,76, pero el total certificado en DOC-4 pág. 2 es USD 73.798,76. La diferencia coincide con el propio detalle de comprobantes de esa certificación."
+    },
+    {
+      "item_id": "AF-13",
+      "afirmacion": "Fecha de constitución en mora. La demandada quedó constituida en mora de pleno derecho el 22 de abril de 2026, por haber vencido el plazo pactado sin que mediara pago ni observación alguna.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "Ningún documento de prueba fija el 22 de abril de 2026 como fecha de constitución en mora; la única intimación acompañada es la carta documento CD 214880917 (DOC-5, pág. 1), impuesta el 9 de marzo y entregada el 11 de marzo de 2026. La fecha invocada carece de constancia que la sostenga."
+    },
+    {
+      "item_id": "AF-14",
+      "afirmacion": "Intereses pretendidos. Se reclaman los intereses devengados desde la fecha de mora y hasta el efectivo pago, a la tasa activa que aplica el Banco de la Nación Argentina para sus operaciones de descuento a treinta días, con más las costas del proceso.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "La orden de compra no prevé intereses por mora ni fija tasa alguna, y su cláusula 5 (DOC-1, pág. 3) excluye expresamente intereses a favor del proveedor. No existe en el legajo prueba que sustente la tasa activa BNA para descuento a treinta días."
+    },
+    {
+      "item_id": "AF-15",
+      "afirmacion": "Inexistencia de pagos parciales. La demandada no efectuó pago alguno, ni total ni parcial, imputable a la obligación que se reclama en autos.",
+      "origen_demanda_pagina": 3,
+      "estado": "contradicha",
+      "documento_id": "DOC-6",
+      "pagina": 1,
+      "fragmento": "Concepto Cancelación facturas 318, 323 y 326 — OC 430011742",
+      "confianza": "alta",
+      "nota": "La constancia de transferencia en DOC-6 pág. 1 acredita un pago de $ 48.920.330,15 imputado a la cancelación de las facturas 318, 323 y 326, con estado Acreditada. Esto contradice la afirmación de inexistencia total de pagos."
+    }
+  ],
+  "resumen_estados": {
+    "respaldada": 4,
+    "sin_respaldo": 4,
+    "contradicha": 7
+  },
+  "requieren_revision_humana": [
+    "AF-03",
+    "AF-09",
+    "AF-11"
+  ]
+}

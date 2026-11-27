@@ -1,0 +1,202 @@
+[
+  {
+    "item_id": "AF-01",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Fecha de ingreso 2 de mayo de 2016"
+      },
+      {
+        "documento_id": "DOC-3",
+        "pagina": 2,
+        "fragmento": "Ingreso: 2 de mayo de 2016 , con antigüedad reconocida desde el 1 de agosto de 2013 por servicios prestados en empresa antecesora."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La fecha de ingreso y la antigüedad desde el 1 de agosto de 2013 surgen de los recibos (DOC-1 pág. 1) y de la pericia contable (DOC-3 pág. 2). La demandada reconoce expresamente la antigüedad desde el 1 de agosto de 2013 en CON pág. 2."
+  },
+  {
+    "item_id": "AF-02",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Categoría Auxiliar de estación, categoría 6"
+      },
+      {
+        "documento_id": "DOC-3",
+        "pagina": 2,
+        "fragmento": "Categoría registrada: Auxiliar de estación, categoría 6, conforme C.C.T. 1764/18 «E»."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "Los recibos de haberes (DOC-1 pág. 1) y la pericia contable (DOC-3 pág. 2) registran la categoría 6, no la categoría 8 afirmada. Las tareas de atención al público, control de acceso y manejo de recaudación no surgen de ningún documento de prueba."
+  },
+  {
+    "item_id": "AF-03",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ningún documento de prueba (DOC-1 a DOC-5) acredita jornada rotativa de seis horas, turnos, francos ni adicional nocturno impago, y la CON (pág. 2, punto 2) niega expresamente la jornada rotativa. Los recibos de haberes y la pericia contable no contienen conceptos de nocturnidad ni registros horarios."
+  },
+  {
+    "item_id": "AF-04",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 3,
+        "fragmento": "Total remunerativo 820.723,20 912.480,44 311.548,16"
+      },
+      {
+        "documento_id": "DOC-1",
+        "pagina": 2,
+        "fragmento": "Totales  912.480,44 220.600,00"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "Los totales de junio de 2025 en DOC-1 pág. 2 y DOC-3 pág. 3 suman 1.133.080,44 (912.480,44 remunerativos más 220.600,00 no remunerativos), no 1.284.320,18. La cifra reclamada no es reproducible con los conceptos certificados."
+  },
+  {
+    "item_id": "AF-05",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Sueldo básico 30 días 612.480,00"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "El recibo de mayo de 2025 (DOC-1 pág. 1) consigna como conceptos remunerativos el sueldo básico, la antigüedad del 9 %, el adicional convenio y el presentismo, lo que coincide con la pericia (DOC-3 pág. 3). La contestación impugna la base por incluir conceptos no remunerativos, pero no niega la composición de estos rubros remunerativos."
+  },
+  {
+    "item_id": "AF-06",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Adicional mensual SUBE   128.420,00"
+      },
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Falla de caja   92.180,00"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "Los recibos de DOC-1 consignan «Adicional mensual SUBE» y «Falla de caja» en la columna no remunerativa, y la contestación (CON, págs. 2-3) admite ese carácter. No hay prueba que contradiga la afirmación."
+  },
+  {
+    "item_id": "AF-07",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-2",
+        "pagina": 3,
+        "fragmento": "queda despedida con justa causa por abandono de trabajo , artículo 244 de la Ley de Contrato de Trabajo"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La carta documento CD 258114022 (DOC-2 pág. 3) invoca expresamente justa causa por abandono de trabajo (art. 244 LCT), lo que contradice el despido sin invocación de causa. La negativa de la contestación no altera el veredicto documental."
+  },
+  {
+    "item_id": "AF-08",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-2",
+        "pagina": 1,
+        "fragmento": "Intímoles plazo cuarenta y ocho horas procedan a registrar correctamente mi categoría profesional"
+      }
+    ],
+    "confianza": "baja",
+    "nota": "El Telegrama Ley 23.789 TL 88204617, impuesto el 23/06/2025 (DOC-2 pág. 1), intima a registrar la categoría y abonar diferencias antes del despido. La contestación desconoce expresamente esta documental (CON pág. 3), por lo que se requiere revisión humana."
+  },
+  {
+    "item_id": "AF-09",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-5",
+        "pagina": 1,
+        "fragmento": "Se comunica que los certificados previstos en el artículo 80 de la Ley de Contrato de Trabajo se encuentran confeccionados y a su disposición en la Gerencia de Recursos Humanos"
+      },
+      {
+        "documento_id": "DOC-2",
+        "pagina": 3,
+        "fragmento": "Certificados artículo 80 L.C.T. a su disposición en el área de personal."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La nota del 18/07/2025 (DOC-5 pág. 1) y la Carta Documento CD 258114022 (DOC-2 pág. 3) acreditan que los certificados del art. 80 fueron puestos a disposición de la actora, lo que contradice la afirmación. La constancia de DOC-5 pág. 2 indica que la ex dependiente no los retiró."
+  },
+  {
+    "item_id": "AF-10",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "El intercambio de correo electrónico con el área de personal no fue acompañado en el legajo; los DOC-1 a DOC-5 solo contienen recibos, telegramas, pericia, acta SECLO y notas de RRHH. TAREA COMPLETADA: veredicto emitido."
+  },
+  {
+    "item_id": "AF-11",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-2",
+        "pagina": 1,
+        "fragmento": "Telegrama Ley 23.789 N° TL 88204617"
+      },
+      {
+        "documento_id": "DOC-2",
+        "pagina": 1,
+        "fragmento": "todo bajo apercibimiento de considerarme injuriada y en situación de despido indirecto por su exclusiva culpa. Ley 24.013."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "El telegrama TL 88204617, impuesto el 23 de junio de 2025, obra en DOC-2 pág. 1 con la intimación bajo Ley 24.013 y el apercibimiento de despido indirecto. La contestación solo desconoce la documental en forma genérica, sin negar este telegrama en particular."
+  },
+  {
+    "item_id": "AF-12",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "baja",
+    "nota": "Ningún documento de prueba (DOC-1 a DOC-5) acredita el total de $ 41.284.630,55; la contestación lo niega (CON pág. 2, punto 8) y la liquidación que la afirmación invoca (DEM) no está en el legajo. Requiere revisión humana."
+  },
+  {
+    "item_id": "AF-13",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ningún documento de prueba fija una constitución en mora el 14 de julio de 2025; esa fecha corresponde a la Carta Documento CD 258114022 de despido (DOC-2 pág. 2-3), que no intima pago. El telegrama de DOC-2 pág. 1 intimaba a regularizar categoría y pagar diferencias en 48 horas, sin fijar mora en esa fecha."
+  },
+  {
+    "item_id": "AF-14",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ningún documento de prueba fija tasa activa del Banco Nación, fecha de mora ni capitalización de intereses. La CON niega la capitalización conforme acta 2764 sin que el legajo lo acredite."
+  },
+  {
+    "item_id": "AF-15",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 3,
+        "fragmento": "Abonada por transferencia a la cuenta de la trabajadora."
+      },
+      {
+        "documento_id": "DOC-3",
+        "pagina": 4,
+        "fragmento": "Consta su pago mediante transferencia bancaria de fecha 8 de agosto de 2025 por $ 1.543.485,88 a la cuenta sueldo de la trabajadora"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "Obra constancia de transferencia bancaria por $ 1.543.485,88 del 8/8/2025 a la cuenta de la actora por la liquidación final, lo que contradice la afirmación de ausencia total de pagos. La propia contestación (CON, pág. 2, punto V.2) reconoce ese pago."
+  }
+]

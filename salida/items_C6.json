@@ -1,0 +1,122 @@
+[
+  {
+    "id": "AF-01",
+    "texto": "Fecha de ingreso y vigencia del vínculo. Mi mandante ingresó a trabajar bajo dependencia de la demandada el 16 de marzo de 2011 y continúa prestando servicios a la fecha de esta presentación.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-02",
+    "texto": "Categoría en la que se encuentra registrado. La demandada registra a mi mandante en la categoría Operario especializado, categoría 5 del C.C.T. 1442/15 «T», y sobre esa base liquida sus haberes.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-03",
+    "texto": "Tareas efectivamente prestadas. Mi mandante ejecuta en forma autónoma y sin supervisión tareas de reparación integral de bogies y de montaje final de equipos de freno, que exceden largamente las asignadas a la categoría en la que se lo registra.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-04",
+    "texto": "Encuadre convencional que corresponde. Las tareas descriptas encuadran en la categoría Oficial de mantenimiento, categoría 9 del C.C.T. 1442/15 «T», que es la que corresponde reconocer a mi mandante.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-05",
+    "texto": "Escala salarial de la categoría reclamada. El básico convencional de la categoría 9 del C.C.T. 1442/15 «T» asciende, a diciembre de 2025, a la suma de $ 1.041.760, según la escala homologada vigente.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-06",
+    "texto": "Diferencia mensual devengada. La diferencia entre lo que mi mandante percibe y lo que le corresponde según el encuadre reclamado asciende a $ 353.720 mensuales, que la demandada le adeuda desde enero de 2024.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-07",
+    "texto": "Suplemento por trabajo nocturno. Mi mandante prestó tareas en turno noche durante el período reclamado, lo que generó el suplemento nocturno que se liquida en sus recibos.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-08",
+    "texto": "Continuidad de la prestación. El vínculo laboral se mantiene vigente y mi mandante continúa desempeñando las mismas tareas que motivan este reclamo.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-09",
+    "texto": "Falta de respuesta de la empleadora. La demandada nunca respondió la solicitud de recategorización presentada por mi mandante, ni le comunicó decisión alguna al respecto.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-10",
+    "texto": "Registro de las tareas en el legajo. El legajo personal de mi mandante no contiene descripción de puesto ni instrumento alguno que delimite las tareas a su cargo.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-11",
+    "texto": "Intercambio de correo electrónico con el área de personal. Con anterioridad al distracto mi mandante mantuvo con el área de personal de la demandada un intercambio de correo electrónico en el que reclamó la correcta registración de su categoría, sin obtener respuesta.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  },
+  {
+    "id": "AF-12",
+    "texto": "Instancia conciliatoria obligatoria. En fecha 12 de febrero de 2026 se celebró la audiencia ante el Servicio de Conciliación Laboral Obligatoria en el expediente SECLO N° 129806/2026, dándose por cumplida la instancia previa que exige la ley 24.635.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  },
+  {
+    "id": "AF-13",
+    "texto": "Suma total reclamada. El total reclamado en autos asciende a PESOS DIECIOCHO MILLONES SEISCIENTOS SESENTA Y CUATRO MIL DOSCIENTOS OCHO CON 40/100 ($ 18.664.208,40), conforme el detalle que antecede y la liquidación que antecede.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  },
+  {
+    "id": "AF-14",
+    "texto": "Intereses pretendidos. Se reclaman los intereses devengados desde la fecha de mora y hasta el efectivo pago, a la tasa activa de la cartera general nominal anual vencida a treinta días del Banco de la Nación Argentina, con más las costas del proceso.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  },
+  {
+    "id": "AF-15",
+    "texto": "Inexistencia de pagos parciales. La demandada no efectuó pago alguno, ni total ni parcial, imputable a la obligación que se reclama en autos.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  }
+]

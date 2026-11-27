@@ -1,0 +1,122 @@
+[
+  {
+    "id": "AF-01",
+    "texto": "Existencia de la orden de compra. En fecha 18 de julio de 2025 la demandada emitió la orden de compra N° 430014908, tramitada bajo el expediente EX-2025-00611240-APN-GMR#SOTR, para el suministro de repuestos destinados a su material rodante.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-02",
+    "texto": "Objeto de la orden de compra. La orden de compra comprendió cinco renglones: zapatas de freno compuestas, amortiguadores verticales de suspensión secundaria, bujes elásticos de brazo de arrastre, placas de desgaste de patín de tercer riel y juntas de estanqueidad para puertas de acceso.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-03",
+    "texto": "Plazo de pago pactado. El pago de cada entrega se convino a los noventa (90) días corridos de la presentación de la factura respectiva.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-04",
+    "texto": "Documentación exigida al proveedor. La orden de compra no exigió a mi mandante la presentación de certificados de origen ni de trazabilidad, extremo que la demandada introdujo con posterioridad y sin sustento contractual.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-05",
+    "texto": "Entrega de la totalidad de los renglones. Mi mandante entregó la totalidad de los repuestos comprendidos en los cinco renglones de la orden de compra, en las cantidades allí previstas.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-06",
+    "texto": "Calidad del material entregado. El material entregado responde íntegramente a las especificaciones técnicas requeridas y fue aceptado sin observación de calidad alguna.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-07",
+    "texto": "Importe de la primera factura. La factura N° 0007-00000512, de fecha 22 de septiembre de 2025, fue emitida por la suma de $ 31.480.200,00.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-08",
+    "texto": "Ausencia de observaciones a las facturas. Ninguna de las facturas emitidas fue observada ni objetada por la demandada dentro de los plazos legales, por lo que constituyen cuenta líquida y exigible.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-09",
+    "texto": "Carta documento. En fecha 29 de enero de 2026 mi parte remitió a la demandada la carta documento N° CD 245118036, intimándola al pago en el plazo de cuarenta y ocho (48) horas bajo apercibimiento de iniciar las acciones judiciales pertinentes. La pieza postal fue efectivamente entregada y no mereció respuesta alguna.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 2
+    }
+  },
+  {
+    "id": "AF-10",
+    "texto": "Pronto despacho. En fecha 4 de febrero de 2026 se presentó ante la Mesa de Entradas de la demandada la nota de pronto despacho N° RA-2026-00147, cuya recepción consta con el sello de Mesa General de Entradas, SOTR S.E..",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  },
+  {
+    "id": "AF-11",
+    "texto": "Silencio de la demandada. Ninguna de las presentaciones referidas fue respondida por la demandada dentro de los plazos que la normativa aplicable le impone, configurándose el silencio que habilita la presente acción.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  },
+  {
+    "id": "AF-12",
+    "texto": "Suma total reclamada. El total reclamado en autos asciende a PESOS NOVENTA Y DOS MILLONES SETECIENTOS CUARENTA Y CUATRO MIL CIENTO OCHENTA CON 00/100 ($ 92.744.180,00), conforme el detalle que antecede y la certificación contable que se acompaña.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  },
+  {
+    "id": "AF-13",
+    "texto": "Fecha de constitución en mora. La demandada quedó constituida en mora de pleno derecho el 6 de diciembre de 2025, por haber vencido el plazo pactado sin que mediara pago ni observación alguna.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  },
+  {
+    "id": "AF-14",
+    "texto": "Intereses pretendidos. Se reclaman los intereses devengados desde la fecha de mora y hasta el efectivo pago, a la tasa activa del Banco de la Nación Argentina para operaciones de descuento a treinta días, con más las costas del proceso.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  },
+  {
+    "id": "AF-15",
+    "texto": "Inexistencia de pagos parciales. La demandada no efectuó pago alguno, ni total ni parcial, imputable a la obligación que se reclama en autos.",
+    "origen": {
+      "documento_id": "DEM",
+      "pagina": 3
+    }
+  }
+]

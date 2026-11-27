@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "expediente-trenes": {
+      "command": "python",
+      "args": ["servidor_mcp.py"]
+    }
+  }
+}
+

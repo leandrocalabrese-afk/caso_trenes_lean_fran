@@ -1,0 +1,181 @@
+{
+  "expediente_id": "C4",
+  "total_afirmaciones_evaluadas": 15,
+  "filas": [
+    {
+      "item_id": "AF-01",
+      "afirmacion": "Existencia de la orden de compra. En fecha 18 de julio de 2025 la demandada emitió la orden de compra N° 430014908, tramitada bajo el expediente EX-2025-00611240-APN-GMR#SOTR, para el suministro de repuestos destinados a su material rodante.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-1",
+      "pagina": 1,
+      "fragmento": "Orden de Compra N° 430014908 Fecha de emisión 18 de julio de 2025 ... Expediente EX-2025-00611240-APN-GMR#SOTR",
+      "confianza": "alta",
+      "nota": "La orden de compra en DOC-1 pág. 1 confirma número, fecha de emisión y expediente invocados. La contestación reconoce expresamente la emisión de la orden (CON pág. 2, punto V.1), por lo que no hay controversia relevante."
+    },
+    {
+      "item_id": "AF-02",
+      "afirmacion": "Objeto de la orden de compra. La orden de compra comprendió cinco renglones: zapatas de freno compuestas, amortiguadores verticales de suspensión secundaria, bujes elásticos de brazo de arrastre, placas de desgaste de patín de tercer riel y juntas de estanqueidad para puertas de acceso.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-1",
+      "pagina": 2,
+      "fragmento": "1 Zapata de freno compuesta, tipo K, para coche remolcado unidad 480",
+      "confianza": "alta",
+      "nota": "La orden de compra N° 430014908 en DOC-1 pág. 2 detalla cinco renglones coincidentes con los descriptos, aunque en el documento la junta figura como 'puerta de acceso' en singular. La contestación reconoce expresamente la emisión de la orden."
+    },
+    {
+      "item_id": "AF-03",
+      "afirmacion": "Plazo de pago pactado. El pago de cada entrega se convino a los noventa (90) días corridos de la presentación de la factura respectiva.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-1",
+      "pagina": 3,
+      "fragmento": "El pago de cada entrega se efectuará a los treinta (30) días corridos de la presentación de la factura",
+      "confianza": "alta",
+      "nota": "La afirmación de un plazo de 90 días es contradicha por la cláusula 1 de la orden de compra en DOC-1 pág. 3, que fija 30 días corridos. La contestación (CON) niega el plazo de 90 días, en coincidencia con la prueba."
+    },
+    {
+      "item_id": "AF-04",
+      "afirmacion": "Documentación exigida al proveedor. La orden de compra no exigió a mi mandante la presentación de certificados de origen ni de trazabilidad, extremo que la demandada introdujo con posterioridad y sin sustento contractual.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-1",
+      "pagina": 3,
+      "fragmento": "3. El proveedor deberá acompañar, por cada lote entregado, la documentación de trazabilidad que se indica en el Anexo A.",
+      "confianza": "alta",
+      "nota": "La orden de compra DOC-1 exige expresamente trazabilidad (cláusula 3, pág. 3) y certificado de origen por lote (Anexo A.1, pág. 4), contrariando la afirmación. La negativa de CON no altera la concluyencia de la prueba documental."
+    },
+    {
+      "item_id": "AF-05",
+      "afirmacion": "Entrega de la totalidad de los renglones. Mi mandante entregó la totalidad de los repuestos comprendidos en los cinco renglones de la orden de compra, en las cantidades allí previstas.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-3",
+      "pagina": 1,
+      "fragmento": "de las doscientas cuarenta (240) placas de desgaste de patín de tercer riel del renglón 4 se reciben ciento cuarenta (140)",
+      "confianza": "alta",
+      "nota": "El acta ACTA-2025-00088-GMR#SOTR en DOC-3 pág. 1 registra entrega parcial: 140 de 240 placas (renglón 4) y 400 de 600 juntas (renglón 5). Ello contradice la entrega total en las cantidades previstas en la orden de compra."
+    },
+    {
+      "item_id": "AF-06",
+      "afirmacion": "Calidad del material entregado. El material entregado responde íntegramente a las especificaciones técnicas requeridas y fue aceptado sin observación de calidad alguna.",
+      "origen_demanda_pagina": 2,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "baja",
+      "nota": "Ningún documento acredita que el material cumpla las especificaciones técnicas ni que haya sido aceptado sin observaciones; el acta de DOC-3 pág. 1 registra recepción bajo reserva por trazabilidad, no por calidad. La contestación niega expresamente la conformidad técnica (CON, pág. 2, punto 3), por lo que requiere revisión humana."
+    },
+    {
+      "item_id": "AF-07",
+      "afirmacion": "Importe de la primera factura. La factura N° 0007-00000512, de fecha 22 de septiembre de 2025, fue emitida por la suma de $ 31.480.200,00.",
+      "origen_demanda_pagina": 2,
+      "estado": "respaldada",
+      "documento_id": "DOC-2",
+      "pagina": 1,
+      "fragmento": "Fecha de emisión 22 de septiembre de 2025 ... Total de la factura $ 31.480.200,00",
+      "confianza": "alta",
+      "nota": "La factura N° 0007-00000512 obrante en DOC-2 pág. 1 está fechada el 22 de septiembre de 2025 y por un total de $ 31.480.200,00, coincidiendo con la afirmación. La contestación impugna solo la factura N° 0007-00000561, no la N° 0007-00000512."
+    },
+    {
+      "item_id": "AF-08",
+      "afirmacion": "Ausencia de observaciones a las facturas. Ninguna de las facturas emitidas fue observada ni objetada por la demandada dentro de los plazos legales, por lo que constituyen cuenta líquida y exigible.",
+      "origen_demanda_pagina": 2,
+      "estado": "contradicha",
+      "documento_id": "DOC-3",
+      "pagina": 2,
+      "fragmento": "la factura N° 0007 -00000561 ha sido observada",
+      "confianza": "alta",
+      "nota": "La Nota NO-2025-00694511 de la Gerencia de Material Rodante observa formalmente la factura 0007-00000561 por no corresponder al material recibido. La afirmación de ausencia total de observaciones queda desvirtuada por esta constancia documental."
+    },
+    {
+      "item_id": "AF-09",
+      "afirmacion": "Carta documento. En fecha 29 de enero de 2026 mi parte remitió a la demandada la carta documento N° CD 245118036, intimándola al pago en el plazo de cuarenta y ocho (48) horas bajo apercibimiento de iniciar las acciones judiciales pertinentes. La pieza postal fue efectivamente entregada y no mereció respuesta alguna.",
+      "origen_demanda_pagina": 2,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "La carta documento CD 245118036 del 29/01/2026 no fue acompañada en el legajo; ninguno de los DOC-1 a DOC-3 la contiene ni acredita su entrega o falta de respuesta. La contestación niega expresamente su remisión (CON, punto 9)."
+    },
+    {
+      "item_id": "AF-10",
+      "afirmacion": "Pronto despacho. En fecha 4 de febrero de 2026 se presentó ante la Mesa de Entradas de la demandada la nota de pronto despacho N° RA-2026-00147, cuya recepción consta con el sello de Mesa General de Entradas, SOTR S.E..",
+      "origen_demanda_pagina": 3,
+      "estado": "respaldada",
+      "documento_id": "DOC-3",
+      "pagina": 3,
+      "fragmento": "Se tiene por presentado el reclamo administrativo previo RA-2026-00147, registrado por la Mesa General de Entradas el 4 de febrero de 2026.",
+      "confianza": "alta",
+      "nota": "DOC-3 pág. 3 confirma que el RA-2026-00147 fue registrado por la Mesa General de Entradas el 4 de febrero de 2026, coincidiendo número, fecha y repartición. La documental lo denomina reclamo administrativo previo y no nota de pronto despacho, aunque se trata del mismo trámite."
+    },
+    {
+      "item_id": "AF-11",
+      "afirmacion": "Silencio de la demandada. Ninguna de las presentaciones referidas fue respondida por la demandada dentro de los plazos que la normativa aplicable le impone, configurándose el silencio que habilita la presente acción.",
+      "origen_demanda_pagina": 3,
+      "estado": "contradicha",
+      "documento_id": "DOC-3",
+      "pagina": 2,
+      "fragmento": "Se hace saber que la factura N° 0007 -00000561 ha sido observada",
+      "confianza": "baja",
+      "nota": "El expediente muestra respuestas de la demandada: la nota NO-2025-00694511 observa la factura (28/11/2025) y la providencia PV-2026-00170833 tiene por presentado el reclamo RA-2026-00147 (9/02/2026). Los plazos normativos aplicables no constan en el legajo, por lo que requiere revisión humana."
+    },
+    {
+      "item_id": "AF-12",
+      "afirmacion": "Suma total reclamada. El total reclamado en autos asciende a PESOS NOVENTA Y DOS MILLONES SETECIENTOS CUARENTA Y CUATRO MIL CIENTO OCHENTA CON 00/100 ($ 92.744.180,00), conforme el detalle que antecede y la certificación contable que se acompaña.",
+      "origen_demanda_pagina": 3,
+      "estado": "contradicha",
+      "documento_id": "DOC-2",
+      "pagina": 3,
+      "fragmento": "Total de la factura $ 21.094.880,00",
+      "confianza": "alta",
+      "nota": "El total de $ 92.744.180,00 surge de incluir la factura 0007-00000561 por $ 36.351.220,00, mientras que la factura en DOC-2 pág. 3 es por $ 21.094.880,00. La certificación contable invocada no obra en el legajo."
+    },
+    {
+      "item_id": "AF-13",
+      "afirmacion": "Fecha de constitución en mora. La demandada quedó constituida en mora de pleno derecho el 6 de diciembre de 2025, por haber vencido el plazo pactado sin que mediara pago ni observación alguna.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "Ningún documento de prueba fija una constitución en mora el 6 de diciembre de 2025; el plazo de 30 días de DOC-1 pág. 3 no permite determinar esa fecha. Además, DOC-3 pág. 2 registra una observación de la factura 0007-00000561 con fecha 28/11/2025, lo que contradice que no haya mediado observación alguna."
+    },
+    {
+      "item_id": "AF-14",
+      "afirmacion": "Intereses pretendidos. Se reclaman los intereses devengados desde la fecha de mora y hasta el efectivo pago, a la tasa activa del Banco de la Nación Argentina para operaciones de descuento a treinta días, con más las costas del proceso.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "alta",
+      "nota": "La orden de compra N° 430014908 (DOC-1, pág. 3, cláusula 4) no prevé intereses ni fija tasa alguna a favor del proveedor, por lo que el reclamo a la tasa activa BNA carece de sustento documental. Las costas son consecuencia procesal y no constituyen un hecho probatorio verificable."
+    },
+    {
+      "item_id": "AF-15",
+      "afirmacion": "Inexistencia de pagos parciales. La demandada no efectuó pago alguno, ni total ni parcial, imputable a la obligación que se reclama en autos.",
+      "origen_demanda_pagina": 3,
+      "estado": "sin_respaldo",
+      "documento_id": "",
+      "pagina": "",
+      "fragmento": "",
+      "confianza": "baja",
+      "nota": "Los documentos DOC-1 a DOC-3 no contienen constancia de pagos ni de transferencias imputadas a las facturas, pero tampoco acreditan expresamente la inexistencia de pagos. La contestación (CON) niega de forma genérica los hechos no reconocidos sin tratar específicamente los pagos, por lo que requiere revisión humana."
+    }
+  ],
+  "resumen_estados": {
+    "respaldada": 4,
+    "sin_respaldo": 5,
+    "contradicha": 6
+  },
+  "requieren_revision_humana": [
+    "AF-06",
+    "AF-11",
+    "AF-15"
+  ]
+}

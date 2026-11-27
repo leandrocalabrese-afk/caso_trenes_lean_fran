@@ -1,0 +1,214 @@
+[
+  {
+    "item_id": "AF-01",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Fecha de ingreso 16 de marzo de 2011"
+      },
+      {
+        "documento_id": "DOC-3",
+        "pagina": 2,
+        "fragmento": "desde el 16 de marzo de 2011, con vínculo vigente a la fecha de este informe."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "Los recibos de haberes (DOC-1) y la pericia contable (DOC-3, pág. 2) confirman el ingreso el 16/03/2011 y el vínculo vigente, y la contestación (CON, punto V.1) reconoce expresamente el vínculo, su fecha de ingreso y su vigencia. TAREA COMPLETADA: veredicto emitido."
+  },
+  {
+    "item_id": "AF-02",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 1,
+        "fragmento": "Categoría Operario especializado, categoría 5 C.C.T. aplicable C.C.T. 1442/15 «T»"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "Los recibos de haberes de DOC-1 consignan la categoría 5 del C.C.T. 1442/15 «T» y la pericia de DOC-3 (pág. 2) la confirma. La contestación en CON (pto. V.1) reconoce expresamente esa registración."
+  },
+  {
+    "item_id": "AF-03",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-4",
+        "pagina": 1,
+        "fragmento": "El puesto no comprende la ejecución autónoma de reparaciones ni el montaje final de equipos de freno, tareas reservadas a la categoría Oficial"
+      },
+      {
+        "documento_id": "DOC-2",
+        "pagina": 2,
+        "fragmento": "Las tareas que menciona son ejecutadas bajo supervisión de un Oficial y no habilitan el encuadre que pretende."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La descripción de puesto DP-2023-00214-GRH#SOTR excluye expresamente la ejecución autónoma de reparaciones y el montaje final de equipos de freno. La carta documento CD 266908114 indica que esas tareas se ejecutan bajo supervisión de un Oficial."
+  },
+  {
+    "item_id": "AF-04",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 3,
+        "fragmento": "Se deja constancia de que la categoría 9 «Oficial de mantenimiento» no integra la escala del C.C.T. 1442/15 «T», cuyo escalafón llega hasta la categoría 8."
+      },
+      {
+        "documento_id": "DOC-4",
+        "pagina": 1,
+        "fragmento": "El puesto no comprende la ejecución autónoma de reparaciones ni el montaje final de equipos de freno, tareas reservadas a la categoría Oficial."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La categoría 9 no integra la escala del C.C.T. 1442/15 «T» según la pericia en DOC-3 pág. 3, cuyo escalafón llega hasta la categoría 8. La descripción de puesto en DOC-4 pág. 1 reserva a la categoría Oficial las reparaciones autónomas y el montaje final de frenos, lo que contradice el encuadre pretendido."
+  },
+  {
+    "item_id": "AF-05",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 3,
+        "fragmento": "Se deja constancia de que la categoría 9 «Oficial de mantenimiento» no integra la escala del C.C.T. 1442/15 «T», cuyo escalafón llega hasta la categoría 8."
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La escala homologada de DOC-3 pág. 3 no incluye la categoría 9, cuyo escalafón llega hasta la categoría 8 con básico de $ 901.320 a dic-2025. Por lo tanto, el básico de $ 1.041.760 no surge de la escala vigente."
+  },
+  {
+    "item_id": "AF-06",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 4,
+        "fragmento": "no surgen diferencias salariales a su favor en el período comprendido entre enero de 2024 y diciembre de 2025"
+      },
+      {
+        "documento_id": "DOC-3",
+        "pagina": 3,
+        "fragmento": "la categoría 9 «Oficial de mantenimiento» no integra la escala del C.C.T. 1442/15 «T»"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La pericia contable (DOC-3 pág. 4) constata que no existen diferencias salariales a favor del actor entre enero de 2024 y diciembre de 2025. El monto de $ 353.720 surge de restar la categoría 5 vigente (básico 688.040) a un básico de categoría 9 (1.041.760) que no integra la escala del convenio (DOC-3 pág. 3)."
+  },
+  {
+    "item_id": "AF-07",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-1",
+        "pagina": 2,
+        "fragmento": "Suplemento nocturno  121.844,00"
+      },
+      {
+        "documento_id": "DOC-3",
+        "pagina": 4,
+        "fragmento": "el suplemento nocturno liquidado en el recibo de septiembre de 2025 responde a la prestación efectiva de tareas en turno noche"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "El recibo de septiembre de 2025 en DOC-1 pág. 2 liquida suplemento nocturno, y la pericia en DOC-3 pág. 4 confirma la prestación efectiva de tareas en turno noche. La contestación reconoce expresamente este hecho en CON pág. 2 (punto V.2)."
+  },
+  {
+    "item_id": "AF-08",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 2,
+        "fragmento": "con vínculo vigente a la fecha de este informe"
+      },
+      {
+        "documento_id": "DOC-2",
+        "pagina": 2,
+        "fragmento": "Las tareas que menciona son ejecutadas bajo supervisión de un Oficial"
+      }
+    ],
+    "confianza": "baja",
+    "nota": "La vigencia del vínculo está acreditada por la pericia en DOC-3 pág. 2 y reconocida en CON pág. 2. La continuidad de las tareas surge de la carta documento de DOC-2 pág. 2, aunque CON niega la ejecución autónoma, por lo que requiere revisión humana."
+  },
+  {
+    "item_id": "AF-09",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-4",
+        "pagina": 2,
+        "fragmento": "su solicitud de recategorización fue analizada por esta Gerencia y desestimada"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La Nota NO-2025-00742118-APN-GRH#SOTR del 27/11/2025 en DOC-4 pág. 2 comunica al actor la desestimación de su solicitud de recategorización. Esto contradice la afirmación de que la demandada nunca respondió ni comunicó decisión alguna."
+  },
+  {
+    "item_id": "AF-10",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-4",
+        "pagina": 1,
+        "fragmento": "Descripción de puesto N° DP-2023-00214-GRH#SOTR"
+      }
+    ],
+    "confianza": "alta",
+    "nota": "La afirmación es contradicha por la descripción de puesto DP-2023-00214-GRH#SOTR en DOC-4 pág. 1, que delimita las tareas del puesto y se incorporó al legajo del agente. La negativa de la contestación (CON, punto 5) no altera esta conclusión documental."
+  },
+  {
+    "item_id": "AF-11",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ningún documento del legajo contiene correos electrónicos intercambiados con el área de personal: DOC-2 son telegramas y DOC-4 es una nota de RRHH que responde a una solicitud de recategorización sin mencionar correos. El intercambio invocado no fue adjuntado, por lo que carece de respaldo probatorio."
+  },
+  {
+    "item_id": "AF-12",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ninguno de los documentos de prueba (DOC-1 a DOC-4) menciona la audiencia de conciliación, el expediente SECLO N° 129806/2026 ni la instancia previa de la ley 24.635. La afirmación carece de constancia en el legajo."
+  },
+  {
+    "item_id": "AF-13",
+    "estado": "contradicha",
+    "evidencia": [
+      {
+        "documento_id": "DOC-3",
+        "pagina": 4,
+        "fragmento": "no surgen diferencias salariales a su favor en el período comprendido entre enero de 2024 y diciembre de 2025"
+      }
+    ],
+    "confianza": "baja",
+    "nota": "La pericia contable (DOC-3 pág. 4) constata que no existen diferencias salariales a favor del actor, lo que contradice el total reclamado. La liquidación que sustenta la suma no obra en el legajo y la CON la niega, por lo que requiere revisión humana."
+  },
+  {
+    "item_id": "AF-14",
+    "estado": "sin_respaldo",
+    "evidencia": [],
+    "confianza": "alta",
+    "nota": "Ningún documento de prueba (DOC-1 a DOC-4) prevé intereses por mora ni fija la tasa activa del Banco de la Nación Argentina. La pretensión de intereses carece de sustento probatorio en el legajo."
+  },
+  {
+    "item_id": "AF-15",
+    "estado": "respaldada",
+    "evidencia": [
+      {
+        "documento_id": "DOC-2",
+        "pagina": 2,
+        "fragmento": "Niego adeudar diferencia salarial alguna."
+      },
+      {
+        "documento_id": "DOC-3",
+        "pagina": 4,
+        "fragmento": "no surgen diferencias salariales a su favor"
+      }
+    ],
+    "confianza": "baja",
+    "nota": "Ningún documento acredita pagos imputados a las diferencias reclamadas, la demandada niega adeudarlas y la pericia no halla diferencias a favor del actor. Los recibos (DOC-1) reflejan salarios ordinarios y suplemento nocturno, cuya imputación a la obligación reclamada requiere revisión humana."
+  }
+]
